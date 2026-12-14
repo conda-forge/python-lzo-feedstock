@@ -1,6 +1,6 @@
 {% set name = "python-lzo" %}
-{% set version = "1.15" %}
-{% set sha256 = "a57aaa00c5c3a0515dd9f7426ba2cf601767dc19dc023d8b99d4a13b0a327b49" %}
+{% set version = "1.16" %}
+{% set sha256 = "e910614d7eaeed45f2b66a78117376c349411578fc9af49068b3e79cccdf8a44" %}
 
 package:
   name: {{ name|lower }}
@@ -8,12 +8,12 @@ package:
 
 source:
   fn: {{ name }}-{{ version }}.tar.gz
-  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
   sha256: {{ sha256 }}
 
 build:
   skip: true  # [win]
-  number: 4
+  number: 0
 
 requirements:
   build:
