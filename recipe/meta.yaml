@@ -1,6 +1,6 @@
 {% set name = "python-lzo" %}
-{% set version = "1.16" %}
-{% set sha256 = "e910614d7eaeed45f2b66a78117376c349411578fc9af49068b3e79cccdf8a44" %}
+{% set version = "1.17" %}
+{% set sha256 = "d892aa9b4a1a6637e0cba1d3833e457c121caec41ae749e3b2352e5b0ecb9dba" %}
 
 package:
   name: {{ name|lower }}
